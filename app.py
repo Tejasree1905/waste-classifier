@@ -84,7 +84,9 @@ st.write(
     "using our trained ResNet-18 AI model."
 )
 
-st.info("Supported categories: Cardboard, Glass, Paper and Plastic.")
+st.info(
+    "Supported categories: Cardboard, Glass, Metal, Paper, Plastic and Trash."
+)
 
 # Image upload
 uploaded_file = st.file_uploader(
