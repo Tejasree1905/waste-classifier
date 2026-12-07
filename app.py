@@ -13,7 +13,14 @@ st.set_page_config(
 )
 
 # Waste categories (same order as training)
-class_names = ['cardboard', 'glass', 'paper', 'plastic']
+class_names = [
+    'cardboard',
+    'glass',
+    'metal',
+    'paper',
+    'plastic',
+    'trash'
+]
 
 # Image preprocessing
 inference_transforms = transforms.Compose([
